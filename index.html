@@ -1,0 +1,168 @@
+<DOCTYPE html></DOCTYPE>
+<html lang="pt-BR">
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Para o amor da minha vida</title>
+        <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+         font-family :'Segoe UI', sans-serif;
+         }
+     
+    body{
+        background-color: #556b2f;
+        color: white;
+        text-align: center;
+
+    }
+     header{
+        padding:50px 20px;
+     }
+     h1{
+        font-size: 3rem;
+     }
+     .subtitulo{
+        margin-top: 15px;
+        font-size: 1.5rem;
+     }
+     section{
+        max-width: 900px;
+        margin: auto;
+        padding: 40px 20px;
+     }
+    .mensagem{
+        background: rgba(255, 255, 255, 0.1);
+        padding: 30px;
+        border-radius: 20px;
+        line-height: 1.8;
+    }
+    .galeria{
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 25px;
+        transition: 0.3s;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    button{
+        background: withe;
+        color: #556b2f;
+        border: none;
+        padding: 15px 25px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+
+    }
+
+    button:hover{
+        opacity: 0.9;
+    }
+        </style>
+        </head>
+        <body>
+            <header>
+                <h1>Para o meu amor</h1>
+                <p class="subtitulo">Cada momento ao seu lado mesmo não sendo muitos (eu quero muito mais), foram inesquecíveis</p>
+            </header>
+            <section>
+                <div class="mensagem">
+                    <p>Às vezes no silêncio da noite eu tenho a certeza que você foi como um diluvio de amor, Arrancando do meu peito uma dor, akakakakkakkakak</p>
+                    <p>Te amo mais do que palavras, músicas ou poemas podem expressar e sou grato por cada instante que compartilhamos juntos.</p>
+                    <p>Com muito carinho:</p>
+                    <p>Seu eterno apaixonado</p>
+                </div>
+            </section>
+<h2 id="contador"></h2>
+
+<script>
+    const inicio = new Date("2025-11-05T23:22:47"); // Troque pela data de vocês
+
+    function atualizarContador() {
+        const agora = new Date();
+        const diferenca = agora - inicio;
+
+        const dias = Math.floor(diferenca / (1000 * 60 * 60 * 24));
+
+        const horas = Math.floor(
+            (diferenca % (1000 * 60 * 60 * 24)) /
+            (1000 * 60 * 60)
+        );
+
+        const minutos = Math.floor(
+            (diferenca % (1000 * 60 * 60)) /
+            (1000 * 60)
+        );
+
+        const segundos = Math.floor(
+            (diferenca % (1000 * 60)) /
+            1000
+        );
+
+        document.getElementById("contador").innerHTML =
+            `❤️ Estamos juntos há <br>
+            ${dias} dias, ${horas} horas, ${minutos} minutos e ${segundos} segundos ❤️`;
+    }
+
+    atualizarContador();
+    setInterval(atualizarContador, 1000);
+</script>
+    
+
+  
+            <button id="PLAY">❤️ PLAY</button>
+
+<audio id="musica" loop>
+    <source src="sozinho.mp4" type="audio/mpeg">
+</audio>
+
+<script>
+document.getElementById("PLAY").addEventListener("click", function() {
+    document.getElementById("musica").play();
+});
+</script>
+            <section>
+                <h2>Galeria de Memórias</h2>
+                <img src="Red Vintage1.jpg" alt="Nossa foto" class="galeria">
+                <img src="Red Vintage2.jpg" alt="Nossa foto" class="galeria">
+                <img src="Red Vintage3.jpg" alt="Nossa foto" class="galeria">
+                <img src="Red Vintage4.jpg" alt="Nossa foto" class="galeria">
+                <img src="Red Vintage5.jpg" alt="Nossa foto" class="galeria"> 
+                <img src="Red Vintage6.jpg" alt="Nossa foto" class="galeria">  
+            </section>
+            </section>
+            </section>
+            </section>
+            </section>
+
+            </section>
+            <section>
+                <h2>Uma surpresa 😘</h2>
+                <button onclick= "mostrarMensagem()">Clique aqui!
+
+                </button>
+            </section>
+            <footer>
+                <p>Feito com amor,para o meu amor</p>
+            </footer>
+
+            <script>
+                function mostrarMensagem(){
+                    alert("Você é a melhor coisa que já me aconteceu, te amo muito! 💖");
+                }
+            </script>
+
+        </body>
+</html>
+
+
+
+    
+
+    
